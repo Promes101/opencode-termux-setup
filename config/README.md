@@ -7,6 +7,7 @@ sem sobrescrever arquivos que já existam.
 ## O que pode ficar aqui
 
 - `opencode.json` — configuração principal (modelo padrão, provedores, permissões)
+- `cli.json` — preferências do terminal (tema, modo claro/escuro)
 - `AGENTS.md` — instruções globais para o agente
 - `agents/` — subagentes personalizados
 - `commands/` — comandos personalizados
@@ -34,3 +35,18 @@ Esses itens são bloqueados pelo `.gitignore`. Para preencher esta pasta, rode
 
 O campo `model` usa o formato `provedor/modelo`. Veja as opções disponíveis com
 `opencode models`. Este arquivo é opcional: sem ele, o OpenCode usa o padrão.
+
+## Exemplo de `cli.json`
+
+```json
+{
+  "theme": {
+    "name": "tokyonight",
+    "mode": "dark"
+  }
+}
+```
+
+Temas disponíveis incluem `tokyonight`, `catppuccin`, `gruvbox`, `dracula`,
+`nord`, `everforest`, `kanagawa`, `rosepine`, `opencode` e `system`.
+Use `"mode": "system"` para seguir o tema do terminal.

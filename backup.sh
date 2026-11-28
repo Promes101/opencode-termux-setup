@@ -8,7 +8,7 @@ CONFIG_SRC="${XDG_CONFIG_HOME:-$HOME/.config}/opencode"
 CONFIG_DST="$REPO_DIR/config"
 
 # Somente estes itens são copiados. Nada de service.json, auth.json, *.db ou logs.
-ITEMS=(opencode.json AGENTS.md agents commands skills plugins themes tui.json)
+ITEMS=(opencode.json cli.json AGENTS.md agents commands skills plugins themes tui.json)
 
 info() { printf '\033[32m==>\033[0m %s\n' "$*"; }
 
