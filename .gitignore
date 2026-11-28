@@ -1,0 +1,22 @@
+# Credenciais e segredos — NUNCA versionar
+service.json
+auth.json
+.env
+.env.*
+
+# Banco de sessões e histórico de conversas
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Dados internos do OpenCode
+log/
+logs/
+snapshot/
+shell/
+cache/
+
+# Sistema
+.DS_Store
+node_modules/
